@@ -1,0 +1,10 @@
+data_1um_bicubic/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.zip
+**/last.pt
+.DS_Store
+Thumbs.db
