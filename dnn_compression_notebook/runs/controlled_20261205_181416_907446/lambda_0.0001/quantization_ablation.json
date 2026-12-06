@@ -1,0 +1,22 @@
+[
+  {
+    "strategy": "straight_through",
+    "checkpoint": "D:\\ChromeDownload\\1512\\ProjectB\\ECE1512_Student_Project\\dnn_compression_notebook\\runs\\controlled_20261205_181416_907446\\lambda_0.0001\\best.pt",
+    "rate_weight": 0.0001,
+    "mse": 0.001008626917609945,
+    "psnr": 31.56316900253296,
+    "ssim": 0.9102937281131744,
+    "estimated_bpp": 1.9374973475933075,
+    "loss": 0.0012023766523692756
+  },
+  {
+    "strategy": "soft",
+    "checkpoint": "D:\\ChromeDownload\\1512\\ProjectB\\ECE1512_Student_Project\\dnn_compression_notebook\\runs\\controlled_20261205_181416_907446\\soft_quantization\\best.pt",
+    "rate_weight": 0.0001,
+    "mse": 0.0010705991589929909,
+    "psnr": 30.915477752685547,
+    "ssim": 0.8967437893152237,
+    "estimated_bpp": 1.9138450622558594,
+    "loss": 0.0012619836652185768
+  }
+]

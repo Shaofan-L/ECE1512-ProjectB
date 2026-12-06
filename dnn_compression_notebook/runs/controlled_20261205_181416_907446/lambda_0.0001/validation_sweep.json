@@ -1,0 +1,38 @@
+[
+  {
+    "rate_weight": 0.0,
+    "checkpoint": "D:\\ChromeDownload\\1512\\ProjectB\\ECE1512_Student_Project\\dnn_compression_notebook\\runs\\controlled_20261205_181416_907446\\lambda_0\\best.pt",
+    "mse": 0.0009950769890565425,
+    "psnr": 31.634827136993408,
+    "ssim": 0.9104010909795761,
+    "estimated_bpp": 2.0,
+    "loss": 0.0009950769890565425
+  },
+  {
+    "rate_weight": 0.0001,
+    "checkpoint": "D:\\ChromeDownload\\1512\\ProjectB\\ECE1512_Student_Project\\dnn_compression_notebook\\runs\\controlled_20261205_181416_907446\\lambda_0.0001\\best.pt",
+    "mse": 0.001008626917609945,
+    "psnr": 31.56316900253296,
+    "ssim": 0.9102937281131744,
+    "estimated_bpp": 1.9374973475933075,
+    "loss": 0.0012023766523692756
+  },
+  {
+    "rate_weight": 0.001,
+    "checkpoint": "D:\\ChromeDownload\\1512\\ProjectB\\ECE1512_Student_Project\\dnn_compression_notebook\\runs\\controlled_20261205_181416_907446\\lambda_0.001\\best.pt",
+    "mse": 0.0010349036165280268,
+    "psnr": 31.42711353302002,
+    "ssim": 0.9075317233800888,
+    "estimated_bpp": 1.9128238260746002,
+    "loss": 0.002947727442602627
+  },
+  {
+    "rate_weight": 0.01,
+    "checkpoint": "D:\\ChromeDownload\\1512\\ProjectB\\ECE1512_Student_Project\\dnn_compression_notebook\\runs\\controlled_20261205_181416_907446\\lambda_0.01\\best.pt",
+    "mse": 0.0011797650367952883,
+    "psnr": 30.5651216506958,
+    "ssim": 0.8991708606481552,
+    "estimated_bpp": 1.8526238203048706,
+    "loss": 0.019706003239843995
+  }
+]

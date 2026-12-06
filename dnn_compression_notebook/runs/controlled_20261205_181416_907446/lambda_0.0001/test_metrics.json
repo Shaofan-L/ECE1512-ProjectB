@@ -1,0 +1,8 @@
+{
+  "checkpoint": "D:\\ChromeDownload\\1512\\ProjectB\\ECE1512_Student_Project\\dnn_compression_notebook\\runs\\controlled_20261205_181416_907446\\lambda_0.0001\\best.pt",
+  "mse": 0.0009266043271054514,
+  "psnr": 31.567306756973267,
+  "ssim": 0.9099460691213608,
+  "estimated_bpp": 1.9396721571683884,
+  "loss": 0.0011205715428222903
+}
